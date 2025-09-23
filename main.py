@@ -126,7 +126,7 @@ app.add_middleware(
 )
 #alteração final
 
-@app.get("/pagina01")
+@app.get("/pagina01.html")
 def pagina01():
     return FileResponse(os.path.join("", "pagina01.html"))
 
